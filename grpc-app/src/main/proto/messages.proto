@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+package lab.messages;
+option java_package = "by.bsuir.proto";
+option java_multiple_files = true;
+
+service MessageStream {
+  rpc Upload(stream Message) returns (UploadResult);
+}
+
+message Message {
+  string text = 1;
+}
+
+message UploadResult {
+  int32 published = 1;
+}

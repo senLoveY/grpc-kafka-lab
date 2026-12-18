@@ -1,0 +1,7 @@
+target/
+.idea/
+*.iml
+kafka/data/
+kafka/server.properties
+*.log
+.DS_Store
