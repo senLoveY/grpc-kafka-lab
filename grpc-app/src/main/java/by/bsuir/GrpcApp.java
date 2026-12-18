@@ -22,7 +22,7 @@ import java.util.concurrent.TimeUnit;
 
 public final class GrpcApp {
     private static final String TOPIC = "lab-messages";
-    private static final int PORT = 50051;
+    private static final int PORT = Integer.getInteger("lab.grpc.port", 50051);
 
     public static void main(String[] args) throws Exception {
         if (args.length != 2 || !(args[0].equals("server") || args[0].equals("client"))) {
